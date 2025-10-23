@@ -25,7 +25,7 @@ const HomePage: React.FC = () => {
             transition={{ duration: 0.5 }}
             className="font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl"
           >
-            Políticas Públicas para Enfermagem
+            Políticas Públicas de Saúde
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}

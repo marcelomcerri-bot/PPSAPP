@@ -43,7 +43,7 @@ const Header: React.FC = () => {
         <div className="container mx-auto flex h-20 items-center justify-between px-4 sm:px-6 lg:px-8">
           <NavLink to="/" className="flex flex-shrink-0 items-center gap-2">
             <BookMarked className="h-8 w-8 text-primary-400" />
-            <span className="text-lg font-bold tracking-tight sm:text-xl">Políticas de Saúde</span>
+            <span className="text-lg font-bold tracking-tight sm:text-xl">Políticas Públicas de Saúde</span>
           </NavLink>
 
           <div className="flex items-center gap-1 sm:gap-3">
