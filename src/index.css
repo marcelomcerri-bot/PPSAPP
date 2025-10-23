@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-gray-800 antialiased dark:bg-slate-950 dark:text-slate-200;
+  scroll-behavior: smooth;
+}
+
+/* Custom prose styles for tables */
+.prose table {
+  @apply w-full text-left;
+}
+.prose thead {
+  @apply border-b border-slate-300 dark:border-slate-600;
+}
+.prose thead th {
+  @apply px-4 py-3 font-semibold text-slate-800 dark:text-slate-200;
+}
+.prose tbody tr {
+  @apply border-b border-slate-200 dark:border-slate-700;
+}
+.prose tbody td {
+  @apply px-4 py-3 align-top;
+}
+.prose tbody tr:last-child {
+  @apply border-none;
+}
