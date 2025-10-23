@@ -35,7 +35,6 @@ npm manifest:
       "preview": "vite preview"
     },
     "dependencies": {
-      "@rollup/rollup-linux-x64-gnu": "^4.18.0",
       "@tailwindcss/typography": "^0.5.10",
       "axios": "^1.7.2",
       "framer-motion": "^11.2.10",
