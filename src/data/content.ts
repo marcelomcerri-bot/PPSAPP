@@ -1,4 +1,4 @@
-import { BookCopy, Scale, Users, BarChart3, Network, HeartPulse, Milestone, ShieldAlert, Stethoscope, Target, GitBranch, DoorOpen, Baby, Activity, Siren, Heart, BookOpen, GitMerge, Recycle, MessageSquareQuote, Search, Handshake, Layers, ArrowRightLeft, Gavel, TrendingDown, Wrench, ListChecks, Database, Focus, ClipboardList, Puzzle, Hospital, ShieldCheck, History, Mic, Landmark, HeartHandshake, TrendingUp } from 'lucide-react';
+import { BookCopy, Scale, Users, BarChart3, Network, HeartPulse, Milestone, ShieldAlert, Stethoscope, Target, GitBranch, DoorOpen, Baby, Activity, Siren, Heart, BookOpen, GitMerge, Recycle, MessageSquareQuote, Search, Handshake, Layers, ArrowRightLeft, Gavel, TrendingDown, Wrench, ListChecks, Database, Focus, ClipboardList, Puzzle, Hospital, ShieldCheck, History, Mic, Landmark, HeartHandshake, TrendingUp, Accessibility, BookCheck } from 'lucide-react';
 
 export const allPolicies = [
   {
@@ -335,5 +335,5 @@ export const allPolicies = [
         { question: "4. Qual o marco legal que estabeleceu a Política Nacional do Idoso (PNI) e qual portaria aprovou a Política Nacional de Saúde da Pessoa Idosa (PNSPI)?", options: [{ text: "PNI foi o Estatuto do Idoso (2003) e a PNSPI foi a Lei 8.080/90.", isCorrect: false }, { text: "PNI foi a Lei 8.842 de 1994 e a PNSPI foi a Portaria 2.528 de 2006.", isCorrect: true }, { text: "PNI foi a Constituição de 1988 e a PNSPI foi a PNI de 1994.", isCorrect: false }, { text: "Ambas foram estabelecidas pela Portaria 2.528 de 2006.", isCorrect: false },], explanation: "É importante diferenciar os marcos: a Política Nacional do Idoso (PNI), que colocou o tema em pauta, é de 1994 (Lei 8.842). Já a Política Nacional de Saúde da Pessoa Idosa (PNSPI), mais específica para a saúde, foi aprovada pela Portaria 2.528 de 2006." }
       ]
     }
-  }
+  },
 ];
