@@ -11,10 +11,9 @@ interface MultipleChoiceQuestionProps {
   question: string;
   options: Option[];
   explanation: string;
-  index: number;
 }
 
-const MultipleChoiceQuestion: React.FC<MultipleChoiceQuestionProps> = ({ question, options, explanation, index }) => {
+const MultipleChoiceQuestion: React.FC<MultipleChoiceQuestionProps> = ({ question, options, explanation }) => {
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [isAnswered, setIsAnswered] = useState(false);
 

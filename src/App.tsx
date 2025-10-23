@@ -1,4 +1,3 @@
-import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
@@ -10,6 +9,8 @@ import PnsttPage from './pages/PnsttPage';
 import SusPage from './pages/SusPage';
 import PoliticasPessoaIdosaPage from './pages/PoliticasPessoaIdosaPage';
 import ReferenciasPage from './pages/ReferenciasPage';
+import GlossaryPage from './pages/GlossaryPage';
+import TimelinePage from './pages/TimelinePage';
 import ScrollToTop from './utils/ScrollToTop';
 
 function App() {
@@ -27,6 +28,8 @@ function App() {
           <Route path="sus" element={<SusPage />} />
           <Route path="politicas-da-pessoa-idosa" element={<PoliticasPessoaIdosaPage />} />
           <Route path="referencias" element={<ReferenciasPage />} />
+          <Route path="glossario" element={<GlossaryPage />} />
+          <Route path="linha-do-tempo" element={<TimelinePage />} />
         </Route>
       </Routes>
     </Router>
