@@ -15,29 +15,31 @@ const OnPageNav: React.FC<OnPageNavProps> = ({ summary }) => {
   const activeSection = useActiveSection(sectionIds);
 
   return (
-    <nav className="sticky top-24 space-y-4 pl-8">
-      <h3 className="font-serif text-lg font-bold text-slate-800 dark:text-slate-200">Nesta Página</h3>
-      <ul className="space-y-2">
-        {summary.map((item) => {
-          const id = item.href.substring(1);
-          const isActive = activeSection === id;
-          return (
-            <li key={item.title}>
-              <a
-                href={item.href}
-                className={`block border-l-2 pl-4 text-sm transition-all duration-200 ${
-                  isActive
-                    ? 'border-primary-500 font-semibold text-primary-600 dark:border-primary-400 dark:text-primary-300'
-                    : 'border-transparent text-slate-500 hover:border-slate-400 hover:text-slate-800 dark:text-slate-400 dark:hover:border-slate-500 dark:hover:text-slate-200'
-                }`}
-              >
-                {item.title}
-              </a>
-            </li>
-          );
-        })}
-      </ul>
-    </nav>
+    <div className="sticky top-24 pl-8">
+      <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-md dark:border-slate-700 dark:bg-slate-800">
+        <h3 className="font-serif text-lg font-bold text-slate-900 dark:text-slate-100">Nesta Página</h3>
+        <ul className="mt-4 space-y-1">
+          {summary.map((item) => {
+            const id = item.href.substring(1);
+            const isActive = activeSection === id;
+            return (
+              <li key={item.title}>
+                <a
+                  href={item.href}
+                  className={`block rounded-md px-3 py-2 text-sm transition-colors duration-200 ${
+                    isActive
+                      ? 'bg-primary-500 font-semibold text-white'
+                      : 'text-slate-600 hover:bg-slate-200/50 hover:text-primary-600 dark:text-white/80 dark:hover:bg-slate-700 dark:hover:text-white'
+                  }`}
+                >
+                  {item.title}
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </div>
   );
 };
 
