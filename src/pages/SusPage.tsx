@@ -49,7 +49,7 @@ const SusPage: React.FC = () => {
         </header>
 
         <main>
-          {content.sections.map((section, index) => (
+          {content.sections.map((section) => (
             <motion.section
               key={section.id}
               id={section.id}
@@ -114,7 +114,6 @@ const SusPage: React.FC = () => {
                 {content.reviewQuestions.map((item, index) => (
                   <MultipleChoiceQuestion
                     key={index}
-                    index={index}
                     question={item.question}
                     options={item.options}
                     explanation={item.explanation}
