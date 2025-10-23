@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { TableProperties, Lightbulb, ShieldCheck } from 'lucide-react';
+import { Table, Lightbulb, ShieldCheck } from 'lucide-react';
 import MultipleChoiceQuestion from '../components/MultipleChoiceQuestion';
 import { allPolicies } from '../data/content';
 import ContentPageLayout from '../components/ContentPageLayout';
@@ -49,7 +49,7 @@ const PoliticasPessoaIdosaPage: React.FC = () => {
         </header>
 
         <main>
-          {content.sections.map((section, index) => (
+          {content.sections.map((section) => (
             <motion.section
               key={section.id}
               id={section.id}
@@ -78,7 +78,7 @@ const PoliticasPessoaIdosaPage: React.FC = () => {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5 }}
           >
-            <InfoCard title="Resumo Prático" icon={TableProperties}>
+            <InfoCard title="Resumo Prático" icon={Table}>
               <div className="overflow-x-auto">
                 <table className="min-w-full">
                   <thead>
@@ -114,7 +114,6 @@ const PoliticasPessoaIdosaPage: React.FC = () => {
                 {content.reviewQuestions.map((item, index) => (
                   <MultipleChoiceQuestion
                     key={index}
-                    index={index}
                     question={item.question}
                     options={item.options}
                     explanation={item.explanation}
