@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import PolicyCard from '../components/PolicyCard';
-import { Users, HeartHandshake, Handshake, Leaf, HardHat, Hospital, Accessibility, BookOpen } from 'lucide-react';
+import { Users, HeartHandshake, Handshake, Leaf, HardHat, Hospital, Accessibility, BookOpen, Heart } from 'lucide-react';
 
 const policies = [
   { title: "SUS", path: "/sus", icon: Hospital, description: "Princípios e diretrizes do Sistema Único de Saúde." },
@@ -10,6 +10,8 @@ const policies = [
   { title: "Estatuto do Idoso", path: "/estatuto-do-idoso", icon: Users, description: "Direitos e garantias para a população idosa." },
   { title: "Políticas da Pessoa Idosa", path: "/politicas-da-pessoa-idosa", icon: Accessibility, description: "Ações e diretrizes para o envelhecimento ativo." },
   { title: "PNAISH", path: "/pnaish", icon: HeartHandshake, description: "Atenção Integral à Saúde do Homem." },
+  { title: "Saúde da Pessoa com Deficiência", path: "/pnspcd", icon: Accessibility, description: "Diretrizes e ações para a atenção integral à saúde da pessoa com deficiência." },
+  { title: "PNSILGBT", path: "/pnslgbt", icon: Heart, description: "Saúde Integral da população LGBT." },
   { title: "PNSTT", path: "/pnstt", icon: HardHat, description: "Saúde e segurança do Trabalhador." },
   { title: "Referências", path: "/referencias", icon: BookOpen, description: "Fontes e bibliografia usadas no site." },
 ];

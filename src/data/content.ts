@@ -336,4 +336,618 @@ export const allPolicies = [
       ]
     }
   },
+  {
+    id: 'pnspcd',
+    path: '/pnspcd',
+    title: 'Saúde da Pessoa com Deficiência',
+    content: {
+      title: "Política Nacional de Saúde da Pessoa com Deficiência",
+      description: "Um guia sobre a política que orienta as ações de saúde para a população com deficiência, promovendo reabilitação, prevenção e inclusão social.",
+      summary: [
+        { title: "Introdução e Fundamentos Legais", href: "#introducao" },
+        { title: "Propósitos da Política", href: "#propositos" },
+        { title: "Diretrizes para Operacionalização", href: "#diretrizes" },
+        { title: "Responsabilidades Institucionais", href: "#responsabilidades" },
+        { title: "Acompanhamento e Avaliação", href: "#avaliacao" },
+        { title: "Resumo Prático", href: "#resumo" },
+        { title: "Questões para Estudo", href: "#questoes" },
+      ],
+      sections: [
+        {
+          id: "introducao",
+          icon: Gavel,
+          title: "1. Introdução e Fundamentos Legais",
+          content: [
+            "A Política Nacional de Saúde da Pessoa Portadora de Deficiência é um instrumento fundamental do setor Saúde para orientar ações voltadas a esse segmento populacional. A base para essa política está firmada nos direitos assegurados pela Constituição Federal de 1988 e por outros instrumentos legais subsequentes.",
+            "A Constituição Federal (artigo 23, capítulo II) estabelece que é uma competência comum da União, dos Estados, do Distrito Federal e dos Municípios cuidar da saúde e assistência públicas, da proteção e garantia das pessoas portadoras de deficiências.",
+            "A Lei n.º 7.853/89, que trata do apoio e integração social das pessoas com deficiência, atribui ao setor Saúde cinco responsabilidades principais:",
+          ],
+          points: [
+            "1. Promoção de ações preventivas.",
+            "2. Criação de uma rede de serviços especializados em reabilitação e habilitação.",
+            "3. Garantia de acesso aos estabelecimentos de saúde e tratamento adequado.",
+            "4. Garantia de atendimento domiciliar de saúde para o deficiente grave não internado.",
+            "5. Desenvolvimento de programas de saúde com participação da sociedade.",
+            "Além disso, os princípios do Sistema Único de Saúde (SUS), presentes na Lei Orgânica da Saúde (Lei n.º 8.080/90), reforçam a importância da universalidade de acesso, a integralidade da assistência e a preservação da autonomia das pessoas na defesa de sua integridade física e moral."
+          ],
+          subsections: [
+            {
+              id: "conceitos-essenciais",
+              title: "1.1 Conceitos Essenciais da Política Nacional (Decreto 3.298/99)",
+              content: ["Esta Política Nacional adota o conceito de deficiência estabelecido pelo Decreto n.º 3.298/99:"],
+              points: [
+                "<strong>Deficiência:</strong> Toda perda ou anormalidade de uma estrutura e/ou função psicológica, fisiológica ou anatômica que gere incapacidade para o desempenho de atividade, dentro do padrão considerado normal para o ser humano.",
+                "<strong>Deficiência Permanente:</strong> Aquela que ocorreu ou se estabilizou por tempo suficiente para não permitir recuperação ou ter baixa probabilidade de alteração, mesmo com novos tratamentos.",
+                "<strong>Incapacidade:</strong> Uma redução efetiva e acentuada da capacidade de integração social, exigindo equipamentos, adaptações, meios ou recursos especiais para que a pessoa possa receber ou transmitir informações necessárias ao seu bem-estar pessoal e ao desempenho de funções."
+              ]
+            },
+            {
+              id: "evolucao-conceitos",
+              title: "1.2 Evolução dos Conceitos de Deficiência: De 1960 à CIF",
+              content: [
+                "O entendimento sobre a deficiência evoluiu significativamente, especialmente a partir da década de 60, quando se começou a refletir sobre a relação entre as limitações da pessoa, a estrutura do meio ambiente e a atitude da população.",
+                "<strong>1. Programa de Ação Mundial para Pessoas com Deficiência (ONU - 1982):</strong> Este programa ressaltou o direito dessas pessoas a oportunidades idênticas e ao usufruto das melhorias de vida resultantes do desenvolvimento social, estabelecendo diretrizes em diversas áreas (saúde, educação, emprego, seguridade social).",
+                "<strong>2. Classificação Internacional de Deficiências, Incapacidades e Desvantagens (CIDID - OMS 1989):</strong> Esta classificação definiu:<br>○ <strong>Deficiência:</strong> Perda ou anormalidade de uma estrutura ou função psicológica, fisiológica ou anatômica.<br>○ <strong>Incapacidade:</strong> Restrição ou falta (devida a uma deficiência) da capacidade de realizar uma atividade na forma ou medida normal para um ser humano.<br>○ <strong>Desvantagem:</strong> Situação prejudicial para o indivíduo em consequência da deficiência ou incapacidade, limitando o desempenho de um papel social normal.",
+                "<strong>3. Classificação Internacional das Deficiências, Atividades e Participação (CIDDM-2 - OMS 1997):</strong> Mudança de foco para apoiar, enfatizar contextos ambientais e potencialidades, em vez de limitações. O termo incapacidade deixou de ser usado por poder ser interpretado como desqualificação social.<br>○ A limitação da atividade (anteriormente incapacidade) é vista como uma dificuldade no desempenho pessoal.<br>○ Incluiu o conceito de participação, que é a interação entre a pessoa com deficiência, a limitação da atividade e os fatores do contexto socioambiental.",
+                "<strong>4. Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF - OMS 2001):</strong> Representa um avanço significativo, adotado por cerca de 200 países. A CIF foca na capacidade das pessoas, e não apenas na doença ou incapacidade.<br>○ A CIF analisa a saúde a partir de cinco categorias: funcionalidade, estrutura morfológica, participação na sociedade, atividades da vida diária e o ambiente social do indivíduo.<br>○ A Deficiência é compreendida como parte ou expressão de uma condição de saúde, mas não implica necessariamente que o indivíduo deva ser considerado doente.<br>○ A CIF organiza e padroniza informações sobre a funcionalidade e suas restrições, fornecendo diretrizes mais precisas para políticas públicas. Ela complementa a Classificação Estatística Internacional de Doenças (CID), que se baseia na etiologia (causas das doenças).",
+                "<h4>Inclusão Social</h4>",
+                "A abordagem evoluída influencia um novo entendimento de práticas de reabilitação, priorizando a inclusão social. A Inclusão Social difere da integração social:",
+              ],
+              points: [
+                "<strong>Inclusão Social</strong> é o processo pelo qual a sociedade se adapta para incluir pessoas com necessidades especiais, ao mesmo tempo em que estas se preparam para assumir seus papéis. É um processo bilateral onde sociedade e indivíduos buscam a equiparação de oportunidades.",
+                "Uma sociedade inclusiva modifica-se para atender a todos, não admitindo preconceitos, discriminações ou barreiras."
+              ]
+            },
+            {
+              id: "dados-epidemiologicos",
+              title: "1.3 Dados Epidemiológicos no Brasil",
+              content: ["A Lei n.º 7.853/89 exigiu a inclusão de questões sobre deficiência nos censos nacionais."],
+              points: [
+                "<strong>Censo Demográfico de 1991:</strong> Identificou 1,49% da população (2.198.988 deficientes). Os tipos mais comuns eram: deficientes mentais (0,45%) e deficientes físicos (0,41%).",
+                "<strong>Censo Demográfico de 2000:</strong> Adotou um conceito ampliado de deficiência, compatível com a CIF, focando nas incapacidades e na percepção das pessoas sobre as alterações na capacidade de realização e participação social.<br>○ Resultado: 24,5 milhões de pessoas com algum tipo de deficiência, o que equivale a 14,5% da população brasileira.<br>○ A maior proporção foi na Região Nordeste (16,8%).<br>○ Distribuição por tipo: deficiência visual (48,1%), deficiência motora (22,9%), deficiência auditiva (16,7%), deficiência mental (8,3%) e deficiência física (4,1%).<br>○ O alto índice de deficiência visual no Censo 2000 é explicado pela combinação do envelhecimento populacional e a ampliação do conceito (incluindo grande ou alguma dificuldade permanente de enxergar, mesmo que não seja cegueira total, desde que não corrigida por órtese). Esse dado também reflete a dificuldade de acesso a serviços ambulatoriais especializados e à aquisição de óculos."
+              ]
+            },
+            {
+              id: "causas-perfil",
+              title: "1.4 Causas e Perfil das Deficiências no Brasil",
+              content: [
+                "As principais causas de deficiências são multifatoriais e refletem o perfil demográfico e social do país:",
+                "1. Transtornos congênitos e perinatais (devido à assistência inadequada à mulher na fase reprodutiva).<br>2. Doenças transmissíveis e crônicas não-transmissíveis.<br>3. Perturbações psiquiátricas.<br>4. Abuso de álcool e drogas; desnutrição.<br>5. Traumas e lesões, em especial acidentes de trânsito e violência urbana nos centros mais desenvolvidos.",
+                "Com o aumento da expectativa de vida, as causas crônico-degenerativas (hipertensão, diabetes, infarto, AVC, Alzheimer, câncer) tornaram-se mais relevantes.",
+                "<strong>Doenças Cerebrovasculares (AVC):</strong> São a terceira causa de morte no Brasil e possuem alto potencial incapacitante, resultando em um grande contingente de indivíduos com hemiplegia e outras sequelas.",
+                "<h4>Tipos Específicos de Deficiência</h4>",
+                "<strong>Deficiência Motora/Física:</strong><br>● Assume maior relevo a partir dos 25 anos, refletindo a importância de acidentes e violências.<br>● Envolve lesões nervosas, neuromusculares e osteoarticulares, ou má-formação.<br>● Dependendo do caso, a locomoção pode ser auxiliada por próteses, cadeiras de rodas ou outros aparelhos auxiliares. Com o desenvolvimento de habilidades, é possível alcançar autonomia e independência.<br>● O termo abrange: paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia (órgãos que passam a se comunicar com o meio externo, como um desvio no sistema excretor), amputação, paralisia cerebral, nanismo e deformidade congênita ou adquirida (exceto as estéticas).",
+                "<strong>Deficiência Visual:</strong><br>● Situação irreversível da função visual, mesmo após tratamentos clínicos, cirúrgicos e uso de óculos convencionais. Prejudica a funcionalidade e a capacidade de realização de tarefas.<br>● Cegueira: Acuidade visual igual ou menor que 0,05 no melhor olho, com a melhor correção óptica.<br>● Baixa Visão: Acuidade visual entre 0,3 e 0,05 no melhor olho, com a melhor correção óptica.<br>● Causas globais na população adulta: catarata, glaucoma e degeneração macular relacionada à idade.<br>● Estima-se que 90% dos casos ocorram em países em desenvolvimento e que a maior parte poderia ser evitada por prevenção ou tratamento.<br>● A Classificação Internacional de Doenças (CID) classifica a perda visual (leve à total) baseada em valores de acuidade e campo visual (classificação quantitativa).",
+                "<strong>Deficiência Múltipla:</strong><br>● Presença de duas ou mais deficiências primárias (mental, visual, auditiva e/ou motora) no mesmo indivíduo.<br>● É mais prevalente na população infantil cega ou com baixa visão nos países em desenvolvimento.<br>● Requer acompanhamento multidisciplinar de longa duração.",
+                "<strong>Deficiência Auditiva:</strong><br>● Perda total ou parcial da capacidade de ouvir (surdez leve, moderada, severa ou profunda).<br>● Causas mais frequentes em crianças (moderada a profunda): rubéola gestacional e outras infecções pré-natais. Em cerca de 33% dos casos, a etiologia não é estabelecida.<br>● Causa mais frequente na infância (leve a moderada): otite média.<br>● Causas em idosos: presbiacusia (perda auditiva devido à idade), com incidência de cerca de 30% na população acima de 65 anos.<br>● Causa comum em adultos: ruído (ambiente de trabalho).<br>● O Ministério da Saúde instituiu a Política Nacional de Atenção à Saúde Auditiva (Portaria GM n.º 2.073/04), que visa beneficiar crianças, trabalhadores e idosos com diagnóstico, aquisição de aparelhos auditivos e terapia. A rede de atenção prevê a implantação de um serviço para cada 1.500.000 habitantes. O SUS também cobre cirurgia de implante coclear.",
+                "<strong>Deficiência Mental:</strong><br>● Substancial limitação da capacidade de aprendizagem e das habilidades para a vida diária.<br>● Caracterizada por um déficit na inteligência conceitual, prática e social.<br>● Manifesta-se antes dos 18 anos, com limitações em duas ou mais áreas de habilidades adaptativas (comunicação, autocuidado, habilidades sociais, saúde e segurança, trabalho, etc.).<br>● Agentes etiológicos: Múltiplos fatores (16,3%), fatores ignorados (15,8%) e anóxia perinatal (falta de oxigênio no parto) (14,7%) são as causas mais citadas em estudos retrospectivos sobre deficiência motora e múltipla."
+              ]
+            },
+            {
+              id: "contexto-atencao",
+              title: "1.5 O Contexto da Atenção e os Desafios no SUS",
+              content: [
+                "Historicamente, a atenção aos deficientes no Brasil surgiu com caráter assistencialista e atendimento elementar, desenvolvido em instituições filantrópicas.",
+                "Apesar dos avanços legais e da criação de programas (como o Programa de Atenção à Saúde da Pessoa Portadora de Deficiência, Portaria n.º 827/1991), o atendimento integral pelo poder público estatal ainda é precário."
+              ],
+              points: [
+                "<strong>Gasto Fragmentado:</strong> Os gastos com internação para reabilitação são baixos (R$ 13,4 milhões em 2006) em comparação com internações de cuidados prolongados em neurologia (R$ 80,6 milhões), evidenciando o sub-registro de internações de reabilitação em hospitais gerais e a não-estruturação desses serviços.",
+                "<strong>Dominância da Fisioterapia:</strong> Os procedimentos de fisioterapia dominam os gastos ambulatoriais (R$ 121,5 milhões em 2006), o que corrobora a perpetuação do atendimento fragmentado e pouco compatível com a proposta de reabilitação integral e multiprofissional.",
+                "<strong>Acesso a Equipamentos:</strong> A concessão e o treinamento para o uso de órteses (aparelho para suprir ou corrigir alteração morfológica ou deficiência de função) e próteses (aparelho que substitui um órgão ou membro) são importantes, mas foram reduzidos ou interrompidos em muitas unidades federadas após a incorporação dos recursos ao teto de custeio ambulatorial.",
+                "Os principais fatores que dificultam resultados positivos na atenção à saúde são:<br>1. A desinformação da sociedade em geral.<br>2. A precária distribuição dos recursos financeiros.<br>3. A visão limitada dos serviços sobre como contribuir para a independência e a qualidade de vida dessas pessoas."
+              ]
+            }
+          ]
+        },
+        {
+          id: "propositos",
+          icon: Target,
+          title: "2. Propósitos da Política Nacional",
+          content: [
+            "Os propósitos centrais desta Política, inserida no setor Saúde e baseada nos direitos universais do indivíduo, são:",
+            "1. Reabilitar a pessoa portadora de deficiência na sua capacidade funcional e no seu desempenho humano, contribuindo para sua inclusão plena em todas as esferas da vida social.",
+            "2. Proteger a saúde desse segmento populacional.",
+            "3. Prevenir agravos que determinem o aparecimento de deficiências.",
+            "A execução deste propósito é pautada na promoção da saúde, requerendo a articulação intersetorial, a participação da sociedade, a criação de ambientes favoráveis à saúde e a adoção de hábitos e estilos saudáveis."
+          ]
+        },
+        {
+          id: "diretrizes",
+          icon: ListChecks,
+          title: "3. Diretrizes para a Operacionalização da Política",
+          content: ["As seguintes diretrizes orientarão planos, programas e projetos:"],
+          subsections: [
+            {
+              id: "promocao-qualidade-vida",
+              title: "3.1 Promoção da Qualidade de Vida das Pessoas Portadoras de Deficiência",
+              content: ["Esta diretriz envolve a mobilização da sociedade (governo, organismos sociais, ONGs) para garantir a igualdade de oportunidades."],
+              points: [
+                "<strong>Criação de Ambientes Favoráveis:</strong> Foco na eliminação de barreiras urbanísticas e arquitetônicas (ex: construção de rampas e corrimãos).",
+                "<strong>Comunicação e Informação:</strong> Adotar múltiplas formas de comunicação e promover o amplo acesso das pessoas com deficiência a informações sobre seus direitos e potencialidades (trabalho, esporte, lazer).",
+                "<strong>Combate ao Preconceito:</strong> Promoção de campanhas de comunicação social e processos educativos para superar preconceitos e posturas que impeçam a inclusão social.",
+                "<strong>Participação Social:</strong> Assegurar a representação das pessoas portadoras de deficiência nos conselhos de saúde nas três esferas de gestão do SUS.",
+                "<strong>Tecnologia Assistiva:</strong> Garantir a qualidade e o suprimento de ajudas técnicas (tecnologia assistiva – equipamentos e medidas adaptativas para independência funcional), estimulando a independência e dignidade."
+              ]
+            },
+            {
+              id: "assistencia-integral",
+              title: "3.2 Assistência Integral à Saúde da Pessoa Portadora de Deficiência",
+              content: ["A assistência deve ser prestada sob o pressuposto de que a pessoa com deficiência é um cidadão que necessita de atenção à saúde comum, além da atenção específica à sua condição."],
+              points: [
+                "<strong>Ampliação da Cobertura:</strong> A cobertura assistencial em reabilitação é atualmente baixa (cerca de 2% do segmento populacional) e precisa ser ampliada.",
+                "<strong>Organização da Rede:</strong> A assistência deve seguir os princípios de descentralização, regionalização e hierarquização dos serviços. A rede compreende:<br>○ Unidades Básicas de Saúde (UBS).<br>○ Centros de Atendimento em Reabilitação (públicos ou privados, ONGs).<br>○ Centros de Referência em Reabilitação (responsáveis por ações de maior complexidade e, preferencialmente, vinculados a hospitais universitários).",
+                "<strong>Abordagem Processual:</strong> A reabilitação é um processo de mão dupla, que deve envolver e trabalhar simultaneamente o indivíduo, a família e a comunidade como agentes prioritários.",
+                "<strong>Diagnóstico Global:</strong> O diagnóstico da deficiência deve ser completo, incluindo:<br>○ A doença e suas causas (diagnóstico etiológico).<br>○ O grau de extensão da lesão (dano físico).<br>○ A mensuração da incapacidade e do comprometimento físico-funcional (real ou potencial).<br>○ A avaliação da situação familiar, condições socioeconômicas, culturais, emocionais e educacionais.",
+                "<strong>Diagnóstico Precoce:</strong> O diagnóstico presuntivo deve ser formulado precocemente, principalmente nos serviços de menor complexidade, para orientar a busca da atenção adequada.",
+                "<strong>Reabilitação Baseada na Comunidade (RBC):</strong> A atuação dos Agentes Comunitários de Saúde (ACS) e das Equipes de Saúde da Família é fundamental para disseminar práticas e estratégias de reabilitação com recursos comunitários.",
+                "<strong>Equipe Interdisciplinar:</strong> As ações de reabilitação devem ter uma abordagem multiprofissional e interdisciplinar.",
+                "<strong>Itens da Atenção Integral:</strong> A atenção integral inclui:<br>○ Ações voltadas para a saúde sexual e reprodutiva.<br>○ Saúde bucal e assistência odontológica (em regime ambulatorial especial ou internação, se necessário).<br>○ Concessão de órteses e próteses, vinculada ao atendimento de reabilitação e prescrita após rigorosa avaliação funcional.<br>○ Fornecimento de medicamentos que auxiliam na redução da incapacidade e estabilidade das condições clínicas.<br>○ Assistência domiciliar em reabilitação (serviços de apoio à vida cotidiana e suporte clínico especializado)."
+              ]
+            },
+            {
+              id: "prevencao-deficiencias",
+              title: "3.3 Prevenção de Deficiências",
+              content: ["A prevenção é crucial, visto que cerca de 70% dos casos são evitáveis ou atenuáveis com medidas apropriadas."],
+              points: [
+                "<strong>Informação e Educação:</strong> Ações dirigidas à população sobre atendimento pré-natal adequado, detecção precoce de deficiências, e conscientização sobre estilos de vida saudáveis (combate ao sedentarismo, tabagismo, drogas).",
+                "<strong>Vacinação:</strong> Programas de vacinação (poliomielite, sarampo, rubéola) devem ser acompanhados de informações sobre a inter-relação entre imunização e prevenção de deficiências. A investigação de citomegalovirose em gestantes deve ser incentivada.",
+                "<strong>Segurança:</strong> Implementação de medidas de segurança e saúde nos ambientes de trabalho.",
+                "<strong>Detecção Genética:</strong> Promover o acesso a exames específicos para detecção de doenças genéticas (ex: exame de cariótipo, pesquisa de erros inatos do metabolismo como fenilcetonúria e hipertiroidismo congênito).",
+                "<strong>Aconselhamento Genético:</strong> Oferecer serviços de genética clínica (ramo da medicina que trata da hereditariedade) para adequado aconselhamento às famílias.",
+                "<strong>Saúde da Criança:</strong> Valorizar o acompanhamento do desenvolvimento infantil (motor, cognitivo, emocional).",
+                "<strong>Redução de Traumas:</strong> Articulação e integração com a Política de Redução da Morbimortalidade por Acidentes e Violências para diminuir sequelas que geram deficiência."
+              ]
+            },
+            {
+              id: "ampliacao-informacao",
+              title: "3.4 Ampliação e Fortalecimento dos Mecanismos de Informação",
+              content: ["É prioritário criar mecanismos para a produção e o monitoramento permanente da ocorrência de deficiências e incapacidades no SUS, subsidiando a tomada de decisões."],
+              points: [
+                "<strong>Estudos Epidemiológicos:</strong> Fomentar estudos clínicos e epidemiológicos, utilizando a metodologia de inquérito domiciliar da OPAS.",
+                "<strong>Censos Demográficos:</strong> Buscar articulação com o IBGE para ajustar quesitos censitários, garantindo a apuração real dos casos.",
+                "<strong>Análise de Dados do SUS:</strong> Dar ênfase à análise de dados dos sistemas de informação (SIA-SUS e SIH-SUS) sobre produção e pagamento de serviços (ambulatoriais, hospitalares, órteses/próteses). Isso permite análises qualitativas e quantitativas sobre o diagnóstico, tratamento, perfil da clientela e impacto dos custos.",
+                "<strong>Cadastro de Serviços:</strong> Realizar anualmente levantamentos e cadastramentos de unidades e especialistas, analisando a oferta de leitos e serviços para identificar lacunas."
+              ]
+            },
+            {
+              id: "organizacao-servicos",
+              title: "3.5 Organização e Funcionamento dos Serviços de Atenção",
+              content: [
+                "A rede de atenção deve ser descentralizada e hierarquizada, com interface com outras políticas públicas. O sistema deve se organizar em pelo menos três níveis de complexidade, que são interdependentes e complementares:",
+                `<div class="overflow-x-auto"><table class="min-w-full">
+                  <thead>
+                    <tr>
+                      <th>Nível de Complexidade</th>
+                      <th>Local de Atendimento e Ações Principais</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="font-medium">1. Atenção Básica</td>
+                      <td>UBS, Equipes de Saúde da Família. Foco em prevenção primária e secundária (ex: controle de gestante de alto risco, controle de hipertensão). Inclui ações básicas de reabilitação (orientações para mobilidade, prevenção de deformidades, estimulação da fala) e a implementação de programas de Reabilitação Baseada na Comunidade (RBC). A UBS é a porta de entrada por excelência.</td>
+                    </tr>
+                    <tr>
+                      <td class="font-medium">2. Atenção Ambulatorial Especializada</td>
+                      <td>Centros de Atendimento em Reabilitação. Foco no tratamento em reabilitação para necessidades específicas advindas da incapacidade. Atuação de profissionais especializados (fisioterapia, terapia ocupacional, fonoaudiologia) e tecnologias apropriadas. Essencial: fornecimento de órteses, próteses, equipamentos auxiliares e outros itens de tecnologia assistiva. Deve operar com sistema de referência e contrarreferência.</td>
+                    </tr>
+                    <tr>
+                      <td class="font-medium">3. Atenção Ambulatorial e Hospitalar Especializada</td>
+                      <td>Centros de Referência em Reabilitação (preferencialmente vinculados a centros universitários). Atendimento de alta complexidade, intervenção intensa e frequente, e recursos humanos altamente especializados. Funções adicionais: docência, pesquisa e capacitação de recursos humanos. Deve dispor de serviços de apoio (neurologia, foniatria, ortopedia, traumatologia).</td>
+                    </tr>
+                  </tbody>
+                </table></div>`,
+                "A rede deve garantir a detecção de todos os tipos e graus de deficiência e o atendimento a pacientes com severo nível de dependência. Unidades filantrópicas podem integrar a rede de forma complementar."
+              ]
+            },
+            {
+              id: "capacitacao-rh",
+              title: "3.6 Capacitação de Recursos Humanos",
+              content: ["A formação de recursos humanos é prioritária."],
+              points: [
+                "<strong>Formação Interdisciplinar:</strong> É necessário superar a escassez de profissionais com domínio do processo reabilitador, formando equipes interdisciplinares de níveis técnico e universitário.",
+                "<strong>Currículos de Graduação:</strong> Promover ações conjuntas com o Ministério da Educação e instituições de ensino superior para incorporar disciplinas e conteúdos de reabilitação e atenção à saúde da pessoa com deficiência nos currículos da área da Saúde.",
+                "<strong>Pós-Graduação e Pesquisa:</strong> Estimular agências de fomento (CNPq, Capes) a ampliar vagas e bolsas de estudo para formação de pesquisadores e profissionais de alto nível na área de reabilitação.",
+                "<strong>Treinamento Comunitário:</strong> Os ACS e profissionais da saúde da família devem receber treinamento para prevenção, detecção precoce, intervenção e encaminhamento adequado.",
+                "<strong>Atendente Pessoal:</strong> Promover treinamento para o atendente pessoal com foco na valorização, autonomia e individualidade do portador de deficiência.",
+                "<strong>Técnicos em Prótese/Órtese:</strong> Criar cursos para formar profissionais especializados na produção de órteses e próteses nos níveis médio e superior."
+              ]
+            }
+          ]
+        },
+        {
+          id: "responsabilidades",
+          icon: ClipboardList,
+          title: "4. Responsabilidades Institucionais",
+          content: ["A atenção à pessoa com deficiência exige esforços múltiplos e articulados, tanto dentro do setor Saúde quanto em parceria com outros setores (articulação intersetorial)."],
+          subsections: [
+            {
+              id: "articulacao-intersetorial",
+              title: "4.1 Articulação Intersetorial",
+              content: [
+                "Os gestores do SUS devem estabelecer parcerias com outros Ministérios federais para alcançar os objetivos da política.",
+                `<div class="overflow-x-auto"><table class="min-w-full">
+                  <thead>
+                    <tr>
+                      <th>Ministério Parceiro</th>
+                      <th>Objetivos da Parceria</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="font-medium">Ministério da Educação</td><td>Difusão de informações sobre prevenção. Estímulo à criação de Centros de Referência em Reabilitação nos hospitais universitários. Garantia de retaguarda clínica para pessoas com deficiência na rede de ensino. Adequação de currículos de saúde para incluir reabilitação. Colaboração na capacitação de docentes para a inclusão.</td></tr>
+                    <tr><td class="font-medium">Ministério do Desenvolvimento Social e Combate à Fome</td><td>Realização de pesquisas epidemiológicas. Encaminhamento do segurado reabilitado para programas de trabalho e reeducação profissional. Treinamento de grupos de cuidadores. Inclusão das unidades da rede de assistência social que já desenvolvem ações de reabilitação no SUS.</td></tr>
+                    <tr><td class="font-medium">Ministério da Justiça</td><td>Observância de normas e legislações de defesa dos direitos de saúde. Promoção da aplicação de dispositivos de segurança no trânsito (ex: cinto de segurança). Fornecimento de subsídios ao Ministério Público para a criminalização da discriminação em serviços médicos e hospitalares.</td></tr>
+                    <tr><td class="font-medium">Ministério das Cidades / Ministério dos Transportes</td><td>Promoção de planos de habitação que eliminem barreiras arquitetônicas e ambientais. Instalação de equipamentos públicos adequados. Promoção de ações em transportes urbanos que facilitem o deslocamento (acessibilidade).</td></tr>
+                    <tr><td class="font-medium">Ministério do Trabalho e Emprego</td><td>Melhoria das condições de emprego e eliminação das discriminações no mercado de trabalho. Promoção de cursos para empregadores visando a eliminação do preconceito. Encaminhamento de pessoas reabilitadas para capacitação profissional e inserção no mercado.</td></tr>
+                    <tr><td class="font-medium">Ministério do Esporte e Turismo</td><td>Implementação de programas esportivos e atividades físicas para a manutenção dos ganhos funcionais obtidos com a reabilitação. Promoção do turismo adaptado.</td></tr>
+                    <tr><td.font-medium>Ministério da Ciência e Tecnologia</td><td>Fomento ao desenvolvimento de pesquisas na área de reabilitação (estudos de prevalência, validação de novas tecnologias de diagnóstico/tratamento, avaliação de modelos de atenção).</td></tr>
+                  </tbody>
+                </table></div>`
+              ]
+            },
+            {
+              id: "responsabilidades-federal",
+              title: "4.2 Responsabilidades do Gestor Federal do SUS (Ministério da Saúde)",
+              content: ["O Ministério da Saúde (MS) tem responsabilidades centrais:"],
+              points: [
+                "Implementar, acompanhar e avaliar a Política Nacional.",
+                "Assessorar os estados na formulação de suas políticas.",
+                "Criar mecanismos que vinculem a transferência de recursos à adoção de um modelo adequado de atenção.",
+                "Promover a capacitação de recursos humanos.",
+                "Apoiar a estruturação de Centros de Referência em Reabilitação.",
+                "Realizar e apoiar estudos epidemiológicos e pesquisas.",
+                "Promover o fornecimento de medicamentos, órteses e próteses.",
+                "Garantir a participação da pessoa com deficiência nas instâncias do SUS.",
+                "Promover a criação de unidades de cuidados diurnos (centros-dia) e atendimento domiciliar.",
+                "Promover ações de reabilitação utilizando recursos comunitários (modelo de Saúde da Família/ACS).",
+                "Promover a adoção de práticas e hábitos de vida saudáveis pela população em geral e pela população com deficiência (prevenção e prevenção de agravos).",
+                "Organizar e manter sistemas de informação e análise."
+              ]
+            },
+            {
+              id: "responsabilidades-estadual",
+              title: "4.3 Responsabilidades dos Gestores Estaduais de Saúde",
+              content: ["As Secretarias Estaduais de Saúde devem:"],
+              points: [
+                "Elaborar, coordenar e executar a política estadual em consonância com a Política Nacional.",
+                "Promover a articulação entre os diferentes setores no estado.",
+                "Garantir o acesso aos medicamentos, órteses e próteses.",
+                "Prestar cooperação técnica aos municípios.",
+                "Viabilizar a participação da pessoa com deficiência nas instâncias do SUS.",
+                "Promover a organização de rede de atenção e o cumprimento das normas e padrões de atenção."
+              ]
+            },
+            {
+              id: "responsabilidades-municipal",
+              title: "4.4 Responsabilidades dos Gestores Municipais de Saúde",
+              content: ["As Secretarias Municipais de Saúde devem:"],
+              points: [
+                "Coordenar e executar as ações das Políticas Nacional e Estadual, definindo componentes específicos para o seu âmbito.",
+                "Integrar a programação municipal à estadual.",
+                "Promover o treinamento e a capacitação de recursos humanos.",
+                "Promover o acesso a medicamentos, órteses e próteses.",
+                "Viabilizar o desenvolvimento de ações de reabilitação com recursos comunitários (modelo de Saúde da Família/ACS).",
+                "Organizar e coordenar a rede de atenção.",
+                "Realizar a articulação com outros setores municipais.",
+                "Apoiar a formação de entidades voltadas para a promoção da vida independente."
+              ]
+            }
+          ]
+        },
+        {
+          id: "avaliacao",
+          icon: Search,
+          title: "5. Acompanhamento e Avaliação",
+          content: [
+            "A implementação da Política Nacional será pautada em um processo de acompanhamento e avaliação permanente para seu contínuo aperfeiçoamento.",
+            "Serão definidos indicadores e parâmetros específicos para medir o alcance dos propósitos e o impacto na qualidade de vida. Exemplos de indicadores incluem:",
+          ],
+          points: [
+            "Índices de cobertura assistencial.",
+            "Taxa de capacitação de recursos humanos.",
+            "Distribuição de medicamentos, órteses e próteses.",
+            "Taxa de implementação de novos leitos de reabilitação.",
+            "Taxas de morbidade; censos demográficos.",
+            "O processo de avaliação também deverá verificar se a política contribui para o cumprimento dos princípios do SUS, destacando:",
+            "A integralidade de assistência (conjunto articulado de ações preventivas e curativas).",
+            "A preservação da autonomia das pessoas.",
+            "A igualdade de assistência.",
+            "A capacidade de resolução dos serviços."
+          ]
+        }
+      ],
+      summaryTable: [
+        { topic: "Fundamentação Legal", concept: "A atenção à pessoa com deficiência é competência comum e deve garantir universalidade e integralidade da assistência.", keywords: "CF/88, Lei 7.853/89, SUS" },
+        { topic: "Conceitos de Deficiência", concept: "A política adota o conceito da CIF, que foca na funcionalidade e capacidade, e não apenas na doença.", keywords: "Deficiência, Incapacidade, CIF" },
+        { topic: "Epidemiologia no Brasil", concept: "O Brasil tem 14,5% da população com algum tipo de deficiência. A deficiência visual (48,1%) é a mais prevalente, devido ao envelhecimento e à ampliação do conceito.", keywords: "Censo 2000, Deficiência Visual" },
+        { topic: "Prevenção", concept: "Prioridade na prevenção de agravos e deficiências, incluindo vacinação e acesso a exames específicos (cariótipo, erros inatos do metabolismo).", keywords: "70% de casos evitáveis, Pré-Natal, Aconselhamento Genético" },
+        { topic: "Assistência e Reabilitação", concept: "A assistência deve ser prestada em três níveis, do básico ao terciário (Centros de Referência). O tratamento deve ser multiprofissional e envolver ativamente o indivíduo, a família e a comunidade.", keywords: "Integralidade, Hierarquização, Multiprofissional" },
+        { topic: "Acesso a Equipamentos", concept: "A concessão desses equipamentos é parte integrante do processo de reabilitação, aumentando a independência, e deve ser garantida no nível secundário de atenção.", keywords: "Órteses, Próteses, Tecnologia Assistiva" },
+        { topic: "Organização do Serviço", concept: "A UBS é a porta de entrada por excelência. O nível terciário de reabilitação deve estar preferencialmente ligado a hospitais universitários.", keywords: "Atenção Básica, Centros de Referência, UBS" },
+        { topic: "Articulação Institucional", concept: "Esforços devem ser compartilhados com outros setores (Educação, Justiça, Transportes) para garantir a inclusão social e eliminar barreiras arquitetônicas.", keywords: "Intersetorialidade, Ministério da Educação, Ministério das Cidades" }
+      ],
+      reviewQuestions: [
+        { question: "1. Qual a principal diferença filosófica entre a antiga Classificação Internacional de Deficiências (CIDID) e a Classificação Internacional de Funcionalidade (CIF)?", options: [{ text: "A CIDID focava nas limitações e desvantagens, enquanto a CIF mudou o foco para a funcionalidade, capacidade e o contexto socioambiental do indivíduo.", isCorrect: true }, { text: "A CIDID era usada apenas no Brasil, enquanto a CIF é mundial.", isCorrect: false }, { text: "A CIDID classificava apenas deficiências físicas, e a CIF incluiu as mentais.", isCorrect: false }, { text: "Não há diferença filosófica, apenas uma atualização dos termos médicos.", isCorrect: false }], explanation: "A principal diferença é o foco. A CIDID (1989) definia a deficiência em termos de perdas e limitações. Já a CIF (2001) promoveu uma evolução ao focar na funcionalidade e capacidade, considerando o contexto socioambiental e a participação como elementos cruciais." },
+        { question: "2. Em que medida doenças crônicas como diabetes e hipertensão se tornam objeto da Política de Saúde da Pessoa com Deficiência?", options: [{ text: "A política foca na prevenção primária dessas doenças.", isCorrect: false }, { text: "Elas não são objeto da política, pois possuem programas específicos.", isCorrect: false }, { text: "A política atua na reabilitação das sequelas e incapacidades que podem ser geradas por essas doenças, como um AVC.", isCorrect: true }, { text: "A política só aborda doenças crônicas de origem genética.", isCorrect: false }], explanation: "As doenças crônicas se tornam campo de intervenção desta política a partir das incapacidades e sequelas que elas podem gerar. Por exemplo, o Acidente Vascular Cerebral (AVC), frequentemente associado a essas doenças, tem um alto potencial incapacitante, e a reabilitação dessas sequelas é um foco da política." },
+        { question: "3. Quais são os três níveis de complexidade previstos para a organização dos serviços de atenção à pessoa com deficiência, e qual é a 'porta de entrada por excelência'?", options: [{ text: "Atenção Primária, Secundária e Terciária, sendo os hospitais a porta de entrada.", isCorrect: false }, { text: "Atenção Básica, Atenção Ambulatorial Especializada e Atenção Hospitalar Especializada, sendo a Unidade Básica de Saúde (UBS) a porta de entrada.", isCorrect: true }, { text: "Atendimento Domiciliar, Ambulatorial e Hospitalar, sendo o CEREST a porta de entrada.", isCorrect: false }, { text: "Prevenção, Tratamento e Reabilitação, sendo os centros de reabilitação a porta de entrada.", isCorrect: false }], explanation: "Os três níveis são: Atenção Básica, Atenção Ambulatorial Especializada e Atenção Ambulatorial e Hospitalar Especializada. A Unidade Básica de Saúde (UBS) é considerada a porta de entrada por excelência devido à sua proximidade com a comunidade." },
+        { question: "4. Conforme a política, quais ações o gestor municipal deve promover em relação aos recursos humanos e comunitários?", options: [{ text: "Contratar exclusivamente médicos especialistas em reabilitação.", isCorrect: false }, { text: "Centralizar todo o atendimento nos hospitais de alta complexidade.", isCorrect: false }, { text: "Focar apenas na distribuição de cadeiras de rodas e próteses.", isCorrect: false }, { text: "Promover a capacitação de equipes interdisciplinares e viabilizar ações de reabilitação com recursos da comunidade (modelo Saúde da Família/ACS).", isCorrect: true }], explanation: "O gestor municipal deve promover o treinamento de equipes interdisciplinares e viabilizar a Reabilitação Baseada na Comunidade (RBC), utilizando estratégias como as das equipes de Saúde da Família e dos Agentes Comunitários de Saúde (ACS)." },
+        { question: "5. De acordo com o Censo de 2000, a deficiência visual foi a mais prevalente. Quais são os dois fatores principais que explicam esse alto índice?", options: [{ text: "Uma epidemia de cegueira e a falta de cirurgias de catarata.", isCorrect: false }, { text: "O envelhecimento populacional e a ampliação do conceito de deficiência, que passou a incluir 'alguma ou grande dificuldade de enxergar'.", isCorrect: true }, { text: "Erros de digitação no censo e a recusa das pessoas em declarar outras deficiências.", isCorrect: false }, { text: "O aumento da poluição visual nas grandes cidades e a má qualidade da iluminação pública.", isCorrect: false }], explanation: "Os dois fatores principais são o envelhecimento da população na década de 90 e a ampliação do conceito de deficiência visual adotado no censo, que passou a incluir não apenas a cegueira, mas também a percepção de dificuldade permanente de enxergar, mesmo que não corrigida por óculos." }
+      ]
+    }
+  },
+  {
+    id: 'pnslgbt',
+    path: '/pnslgbt',
+    title: 'PNSILGBT',
+    content: {
+      title: "Política Nacional de Saúde Integral LGBT",
+      description: "Um guia sobre a política que reconhece as demandas de saúde da população LGBT, combatendo a discriminação e promovendo a equidade no SUS.",
+      summary: [
+        { title: "Contexto e Luta Histórica", href: "#contexto" },
+        { title: "Orientação Sexual e Gênero na Saúde", href: "#determinacao-social" },
+        { title: "A Política Nacional de Saúde Integral LGBT", href: "#politica" },
+        { title: "Responsabilidades Institucionais", href: "#responsabilidades" },
+        { title: "Plano Operativo (2012-2015)", href: "#plano-operativo" },
+        { title: "Resumo Prático", href: "#resumo" },
+        { title: "Questões para Estudo", href: "#questoes" },
+      ],
+      sections: [
+        {
+          id: "contexto",
+          icon: History,
+          title: "1. Contextualização e História da Luta pelo Direito à Saúde LGBT",
+          content: [
+            "O direito à saúde no Brasil, consagrado na Constituição de 1988, é fruto da luta do Movimento da Reforma Sanitária e adota um conceito ampliado, onde saúde é resultado do acesso a políticas sociais universais, e não apenas da assistência médica.",
+            "A Política Nacional de Saúde Integral de Lésbicas, Gays, Bissexuais, Travestis e Transexuais (LGBT) é um marco no reconhecimento das demandas de uma população vulnerável."
+          ],
+          subsections: [
+            {
+              id: "movimento-social",
+              title: "1.1 O Movimento Social e a Epidemia de HIV/Aids",
+              content: [
+                "Com a redemocratização nos anos 1970, surgiram movimentos em defesa das liberdades sexuais, como o Grupo Somos. A visibilidade das questões de saúde LGBT aumentou nos anos 1980 com a epidemia de HIV/Aids, inicialmente associada aos gays.",
+                "O Ministério da Saúde, em parceria com movimentos sociais, desenvolveu estratégias de prevenção. Com o tempo, o movimento incorporou lésbicas e travestis, ampliando as demandas e tornando a política transversal, abrangendo promoção, atenção e participação social."
+              ]
+            },
+            {
+              id: "evolucao-politica",
+              title: "1.2 Evolução da Representação Política",
+              content: [
+                "Em 2008, a Conferência Nacional GLBT adotou a sigla LGBT, formalizando a visibilidade política das mulheres no movimento. Embora o movimento de travestis tenha se organizado nos anos 90, a pauta das mulheres lésbicas e bissexuais teve menos força inicial.",
+                "A luta se expandiu para direitos civis, políticos e humanos, resultando em marcos importantes:",
+              ],
+              points: [
+                "<strong>2004:</strong> Instituição do programa 'Brasil sem Homofobia' e criação do Comitê Técnico de Saúde da População GLTB no Ministério da Saúde.",
+                "<strong>2006:</strong> Conquista de representação LGBT no Conselho Nacional de Saúde (CNS), permitindo um debate permanente sobre o tema.",
+                "<strong>2007:</strong> Na 13ª Conferência Nacional de Saúde, a orientação sexual e a identidade de gênero foram incluídas formalmente na análise da determinação social da saúde."
+              ]
+            },
+            {
+              id: "marco-legal",
+              title: "1.3 O Marco Legal e a Base Constitucional",
+              content: [
+                "A política, aprovada pelo CNS em 2009 e publicada como Portaria nº 2.836 em 2011, é um documento que legitima as necessidades da população LGBT, alinhada ao princípio da equidade da Constituição e às diretrizes do 'Brasil sem Homofobia' e do PNDH 3."
+              ]
+            },
+            {
+              id: "importancia-equidade",
+              title: "1.4 A Importância da Equidade no SUS",
+              content: [
+                "A Política LGBT é uma iniciativa fundamental para a construção da equidade no SUS, que significa tratar desigualmente os desiguais, investindo mais onde a vulnerabilidade é maior para reduzir desigualdades injustas e evitáveis (iniquidades)."
+              ]
+            }
+          ]
+        },
+        {
+          id: "determinacao-social",
+          icon: Network,
+          title: "2. Orientação Sexual e Identidade de Gênero na Determinação Social da Saúde",
+          content: [],
+          subsections: [
+            {
+              id: "compreendendo-determinacao",
+              title: "2.1 Compreendendo a Determinação Social",
+              content: ["A determinação social da saúde entende que o processo saúde-doença é influenciado por fatores sociais amplos (exclusão, desemprego, falta de moradia), e não apenas biológicos."]
+            },
+            {
+              id: "efeitos-discriminacao",
+              title: "2.2 Efeitos da Discriminação e da Exclusão (Homofobias)",
+              content: [
+                "No contexto LGBT, a determinação social reconhece que todas as formas de discriminação causam sofrimento e doença. A política utiliza o termo <strong>homofobias</strong> para agregar lesbofobia, gayfobia, bifobia, travestifobia e transfobia.",
+                "Esses preconceitos raramente ocorrem isoladamente, sendo reforçados por machismo, racismo e misoginia. O principal objeto da política é o sofrimento decorrente da discriminação, cuja superação exige uma mudança de valores coletiva."
+              ]
+            },
+            {
+              id: "desigualdades-vulnerabilidades",
+              title: "2.3 Desigualdades e Vulnerabilidades Específicas",
+              content: [],
+              points: [
+                "<strong>Lésbicas e Mulheres Bissexuais:</strong> Cerca de 40% não revelam sua orientação sexual nos serviços de saúde. A cobertura do exame Papanicolau é de 66,7%, menor que os 89,7% entre heterossexuais. Foram historicamente excluídas das ações de prevenção de Aids.",
+                "<strong>Gays e Homens Bissexuais:</strong> Apresentam maior vulnerabilidade ao HIV, associada à homofobia que leva ao exercício clandestino da sexualidade. O Brasil registrou 360 homicídios de LGBT entre 2003 e 2005, com maior incidência entre gays no Nordeste.",
+                "<strong>Travestis e Transexuais:</strong> Enfrentam problemas complexos. A prostituição como meio de sobrevivência expõe a drogas, silicone industrial e violência. Há alta prevalência de depressão e ansiedade. O uso de silicone industrial e hormônios sem orientação causa mortes e sequelas graves (AVC, infarto). O sofrimento pela inadequação corporal pode levar à automutilação e suicídio, justificando o <strong>Processo Transexualizador</strong> no SUS. Transexuais masculinos demandam mastectomia e histerectomia. A falta de respeito ao <strong>nome social</strong> é uma violência diária, e sua garantia na Carta dos Direitos dos Usuários da Saúde foi uma conquista desta política."
+              ]
+            }
+          ]
+        },
+        {
+          id: "politica",
+          icon: Gavel,
+          title: "3. A Política Nacional de Saúde Integral LGBT",
+          content: [],
+          subsections: [
+            {
+              id: "fundamentacao-legal",
+              title: "3.1 Fundamentação Legal",
+              content: ["A política se baseia na CF/88 (cidadania, dignidade, não discriminação) e nos princípios do SUS (Universalidade, Integralidade, Participação Social)."]
+            },
+            {
+              id: "marca-objetivo",
+              title: "3.2 Marca e Objetivo Geral da Política",
+              content: [
+                "<strong>Marca:</strong> O reconhecimento de que a discriminação por orientação sexual e identidade de gênero é um determinante social da saúde, gerando adoecimento pelo preconceito.",
+                "<strong>Objetivo Geral:</strong> Promover a saúde integral da população LGBT, eliminando a discriminação institucional, reduzindo desigualdades e consolidando o SUS como sistema universal, integral e equitativo."
+              ]
+            },
+            {
+              id: "objetivos-especificos",
+              title: "3.3 Objetivos Específicos",
+              content: ["A política define 24 objetivos específicos (Portaria nº 2.836/2011), focados em gestão, acesso, qualificação de serviços e combate à discriminação. Os principais são:"],
+              points: [
+                "Instituir mecanismos de gestão para maior equidade no SUS, considerando raça, cor, etnia e território.",
+                "Fortalecer a participação de representações LGBT nos Conselhos e Conferências de Saúde.",
+                "Ampliar o acesso da população LGBT aos serviços de saúde.",
+                "Qualificar a rede de serviços do SUS para o cuidado integral.",
+                "Qualificar a informação em saúde (coleta, processamento, análise) sobre a população LGBT.",
+                "Realizar estudos e pesquisas sobre as necessidades de saúde da população LGBT.",
+                "Garantir acesso ao Processo Transexualizador no SUS.",
+                "Promover iniciativas para redução de riscos do uso prolongado de hormônios.",
+                "Reduzir danos relacionados ao uso excessivo de medicamentos, drogas e fármacos.",
+                "Reduzir problemas de saúde mental (drogadição, alcoolismo, depressão, suicídio).",
+                "Oferecer atenção integral para DSTs, HIV, AIDS e hepatites virais.",
+                "Prevenir novos casos de cânceres ginecológicos (colo de útero, mama) entre lésbicas e bissexuais.",
+                "Prevenir novos casos de câncer de próstata entre gays, bissexuais, travestis e transexuais.",
+                "Garantir os direitos sexuais e reprodutivos da população LGBT.",
+                "Atuar na eliminação do preconceito e discriminação nos serviços de saúde.",
+                "Garantir o uso do nome social de travestis e transexuais.",
+                "Incluir ações educativas para promoção da autoestima e eliminação do preconceito."
+              ]
+            },
+            {
+              id: "diretrizes-politica",
+              title: "3.4 Diretrizes da Política",
+              content: ["As diretrizes orientam os planos e projetos, focando em:",],
+              points: [
+                "Respeito aos Direitos Humanos e eliminação do estigma e das homofobias.",
+                "Promoção da cidadania LGBT por meio da articulação intersetorial (educação, trabalho, segurança).",
+                "Implementação de ações e procedimentos no SUS para alívio do sofrimento de pessoas trans.",
+                "Inclusão da temática de orientação sexual e identidade de gênero na Educação Permanente do SUS.",
+                "Fortalecimento da representação do movimento social nos espaços de participação social."
+              ]
+            }
+          ]
+        },
+        {
+          id: "responsabilidades",
+          icon: ClipboardList,
+          title: "4. Responsabilidades e Atribuições Institucionais",
+          content: ["A implementação exige gestão solidária e compartilhada entre União, Estados e Municípios."],
+          subsections: [
+            {
+              id: "articulacao-intersetorial",
+              title: "4.1 Articulação Intersetorial",
+              content: ["O Ministério da Saúde deve promover articulação com as demais políticas para garantir a inclusão social e a eliminação da discriminação."]
+            },
+            {
+              id: "competencias-federal",
+              title: "4.2 Competências do Gestor Federal (Ministério da Saúde)",
+              content: ["O MS deve:",],
+              points: [
+                  "Apoiar técnica e politicamente a implantação da Política.",
+                  "Conduzir pactuações na Comissão Intergestores Tripartite (CIT).",
+                  "Distribuir a Carta dos Direitos dos Usuários e garantir o respeito ao nome social.",
+                  "Definir estratégias para garantir os direitos reprodutivos.",
+                  "Elaborar protocolos clínicos sobre uso de hormônios e implante de próteses de silicone.",
+                  "Elaborar protocolo para mastectomia e histerectomia em transexuais masculinos.",
+                  "Incluir os quesitos de orientação sexual e identidade de gênero nos prontuários e sistemas de notificação.",
+                  "Promover ações de vigilância e atenção em casos de violência contra a população LGBT.",
+                  "Fomentar estudos e pesquisas."
+              ]
+            },
+            {
+              id: "competencias-estadual",
+              title: "4.3 Competências das Secretarias Estaduais de Saúde",
+              content: ["Os Estados devem:",],
+              points: [
+                  "Definir estratégias e plano de ação estadual.",
+                  "Conduzir pactuações na Comissão Intergestores Bipartite (CIB).",
+                  "Coordenar, monitorar e avaliar a implementação no estado, apoiando os municípios.",
+                  "Incluir a Política nos Planos Estaduais de Saúde e PPAs.",
+                  "Incentivar a criação de espaços de promoção da equidade."
+              ]
+            },
+            {
+              id: "competencias-municipal",
+              title: "4.4 Competências das Secretarias Municipais de Saúde",
+              content: ["Os Municípios devem:",],
+              points: [
+                  "Implementar a Política localmente, com metas próprias.",
+                  "Identificar as necessidades de saúde da população LGBT local.",
+                  "Incluir a Política no Plano Municipal de Saúde e PPA.",
+                  "Estabelecer mecanismos de monitoramento e avaliação.",
+                  "Articular com outros setores governamentais e não-governamentais.",
+                  "Implantar práticas educativas na rede para melhorar o respeito a LGBT.",
+                  "Apoiar a participação social nos Conselhos Municipais de Saúde."
+              ]
+            }
+          ]
+        },
+        {
+          id: "plano-operativo",
+          icon: ListChecks,
+          title: "5. Plano Operativo da Política (2012–2015)",
+          content: ["O Plano Operativo estruturou estratégias para gestores em quatro eixos para enfrentar as iniquidades em saúde."],
+          subsections: [
+            {
+              id: "eixo1-acesso",
+              title: "5.1 Eixo 1: Acesso da População LGBT à Atenção Integral à Saúde",
+              content: ["Focado em superar barreiras de acesso por meio de:",],
+              points: [
+                  "Adoção de mecanismos gerenciais para promoção da equidade.",
+                  "Enfrentamento do preconceito e discriminação nos serviços.",
+                  "Garantia do uso do nome social (Portaria nº 1.820/2009).",
+                  "Qualificação dos profissionais de saúde para as especificidades LGBT.",
+                  "Desenvolvimento de estratégias na rede de Saúde Mental, Álcool e outras Drogas.",
+                  "Ampliação do Processo Transexualizador em mais quatro serviços."
+              ]
+            },
+            {
+              id: "eixo2-promocao",
+              title: "5.2 Eixo 2: Ações de Promoção e Vigilância em Saúde",
+              content: ["Focado na produção de dados e enfrentamento da violência, com as seguintes estratégias:",],
+              points: [
+                  "Aperfeiçoamento dos instrumentos de vigilância, inserindo os quesitos de orientação sexual e identidade de gênero.",
+                  "Qualificação da coleta e análise de dados específicos, com recorte étnico-racial e territorial.",
+                  "Desenvolvimento de estratégias de vigilância, prevenção e atenção em casos de violence.",
+                  "Qualificação da notificação de violência no Sistema de Vigilância de Violências e Acidentes (Viva)."
+              ]
+            },
+            {
+              id: "eixo3-educacao",
+              title: "5.3 Eixo 3: Educação Permanente e Educação Popular em Saúde",
+              content: ["Visava garantir a educação em saúde para gestores, trabalhadores e controle social, por meio de:",],
+              points: [
+                  "Inserção da temática LGBT nos processos de educação permanente.",
+                  "Ações para o controle social sobre o enfrentamento às discriminações.",
+                  "Inclusão da temática em cursos EAD (UnaSUS) e para conselheiros de saúde.",
+                  "Utilização de programas como Pró-Saúde e PET Saúde para abordar a política."
+              ]
+            },
+            {
+              id: "eixo4-monitoramento",
+              title: "5.4 Eixo 4: Monitoramento e Avaliação",
+              content: ["Tratava da verificação do impacto da Política, com as seguintes estratégias:",],
+              points: [
+                  "O monitoramento deve se basear nas ações propostas e alinhadas aos Planos de Saúde e ao PPA.",
+                  "Os indicadores devem se basear na morbimortalidade e no acesso da população à atenção integral."
+              ]
+            }
+          ]
+        }
+      ],
+      summaryTable: [
+        { topic: "Fundamentação e Marco", concept: "A Política visa a equidade, baseada na CF/88 e nos princípios do SUS, reforçando a cidadania e a dignidade humana.", keywords: "CF/88, SUS, Portaria 2.836/11, Equidade" },
+        { topic: "Marca da Política", concept: "Reconhece a discriminação por orientação sexual e identidade de gênero como um fator crucial na determinação social do sofrimento e adoecimento da população LGBT.", keywords: "Discriminação Institucional, Determinação Social" },
+        { topic: "Combate ao Preconceito", concept: "A eliminação das homofobias (lesbofobia, gayfobia, bifobia, travestifobia, transfobia) é um objetivo central, pois elas se reforçam por outros preconceitos, como o racismo e o machismo.", keywords: "Homofobias, Racismo, Misoginia" },
+        { topic: "Atenção Específica T/T", concept: "Garantia do uso do nome social. É fundamental garantir acesso ao Processo Transexualizador e mitigar os riscos do uso indiscriminado de hormônios e silicone industrial.", keywords: "Nome Social, Processo Transexualizador, Hormônios" },
+        { topic: "Informação e Dados", concept: "O Ministério da Saúde deve incluir os quesitos de orientação sexual e identidade de gênero nos prontuários clínicos e sistemas de informação (como o SVS) para melhor planejar e vigiar a violência.", keywords: "Quesitos de Orientação/Gênero, SVS, Prontuários" },
+        { topic: "Responsabilidades", concept: "O MS elabora protocolos (hormônios, mastectomia, histerectomia). Estados coordenam o plano estadual. Municípios implementam e identificam necessidades locais. Educação Permanente é responsabilidade de todas as esferas.", keywords: "MS, Estados, Municípios, Educação Permanente" }
+      ],
+      reviewQuestions: [
+        { question: "1. A Política Nacional de Saúde Integral LGBT é classificada como 'transversal'. Historicamente, como essa característica se manifestou?", options: [{ text: "Pela tradução da política para várias línguas e dialetos regionais.", isCorrect: false }, { text: "Pela ampliação das demandas para além do HIV/Aids, incorporando pautas de promoção, cuidado e participação social que permeiam todas as áreas da saúde.", isCorrect: true }, { text: "Pela obrigatoriedade de sua aplicação apenas em hospitais universitários.", isCorrect: false }, { text: "Pela articulação exclusiva com o Ministério da Educação para ações em escolas.", isCorrect: false }], explanation: "A transversalidade se manifestou pela expansão das demandas. O foco inicial no HIV/Aids, centrado em homens gays, foi ampliado para incluir pautas de lésbicas e travestis, abrangendo promoção, atenção, cuidado e participação social, devendo, assim, permear todas as áreas e ações do Ministério da Saúde." },
+        { question: "2. Qual é a 'marca' fundamental da Política LGBT e como ela se conecta à Determinação Social da Saúde?", options: [{ text: "A marca é a criação de hospitais exclusivos para a população LGBT.", isCorrect: false }, { text: "A marca é o reconhecimento de que a discriminação (homofobias) é um determinante social que causa sofrimento e adoecimento.", isCorrect: true }, { text: "A marca é a distribuição gratuita de hormônios para todas as pessoas trans.", isCorrect: false }, { text: "A marca é a proibição de pesquisas sobre a saúde da população LGBT.", isCorrect: false }], explanation: "A marca da política é o reconhecimento de que a discriminação e o estigma social (agregados no termo 'homofobias') incidem diretamente na Determinação Social da Saúde, sendo considerados causas diretas de sofrimento e adoecimento." },
+        { question: "3. A política prevê a elaboração de protocolos clínicos para travestis e transexuais. Quais são as três principais áreas de risco que justificam esses protocolos?", options: [{ text: "Protocolos para cirurgia bariátrica, tratamento de calvície e clareamento dental.", isCorrect: false }, { text: "Protocolos para uso de hormônios, implante de próteses/silicone e cirurgias de redesignação (mastectomia/histerectomia).", isCorrect: true }, { text: "Protocolos para acompanhamento nutricional, dermatológico e oftalmológico.", isCorrect: false }, { text: "Protocolos para tratamento de doenças infecciosas comuns na infância.", isCorrect: false }], explanation: "As três áreas de risco que demandam protocolos específicos são: 1) o uso indiscriminado de hormônios e suas sequelas (AVC, infarto); 2) os riscos do uso de silicone industrial; e 3) as demandas por cirurgias como mastectomia e histerectomia, cujo acesso alivia o sofrimento psíquico." },
+        { question: "4. Qual a diferença de responsabilidade entre o Gestor Federal (MS) и as Secretarias Municipais na inclusão de dados sobre a população LGBT no SUS?", options: [{ text: "O MS coleta os dados e os municípios apenas os armazenam.", isCorrect: false }, { text: "Os municípios definem os padrões nacionais e o MS os aplica localmente.", isCorrect: false }, { text: "O MS deve incluir os quesitos de orientação sexual/identidade de gênero nos sistemas nacionais (prontuários, notificações), enquanto os municípios devem identificar as necessidades locais e monitorar a implementação da política.", isCorrect: true }, { text: "Não há diferença, ambos têm exatamente as mesmas responsabilidades.", isCorrect: false }], explanation: "A responsabilidade é compartilhada com focos distintos: compete ao Ministério da Saúde (Federal) padronizar a coleta de dados em nível nacional, incluindo os quesitos nos sistemas. Compete aos Municípios usar esses dados e outros para identificar as necessidades de sua população local e monitorar a política em seu território." },
+        { question: "5. A garantia do uso do nome social é uma conquista importante desta política. Em qual documento esse direito foi formalmente incluído?", options: [{ text: "Na Constituição Federal de 1988.", isCorrect: false }, { text: "Na Lei Orgânica da Saúde (Lei 8.080/90).", isCorrect: false }, { text: "No Código de Ética Médica.", isCorrect: false }, { text: "Na Carta dos Direitos dos Usuários da Saúde (Portaria nº 1.820/2009).", isCorrect: true }], explanation: "A falta de respeito ao nome social é uma violência diária. Como decorrência da Política LGBT, a garantia do seu uso foi incluída na Carta dos Direitos dos Usuários da Saúde, promovendo dignidade e humanização no atendimento." }
+      ]
+    }
+  }
 ];

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Table, Lightbulb, ShieldCheck } from 'lucide-react';
 import { allPolicies } from '../data/content';
 import ContentPageLayout from '../components/ContentPageLayout';
-import OpenEndedQuestion from '../components/OpenEndedQuestion';
+import MultipleChoiceQuestion from '../components/MultipleChoiceQuestion';
 
 const InfoCard: React.FC<{ title: string; children: React.ReactNode; icon: React.ElementType }> = ({ title, children, icon: Icon }) => (
   <div className="mb-8 rounded-lg border border-slate-200 bg-white p-6 shadow-lg dark:border-slate-700 dark:bg-slate-800 sm:p-8">
@@ -89,7 +89,7 @@ const PnspcdPage: React.FC = () => {
           ))}
 
           <motion.section
-            id="resumo-pratico"
+            id="resumo"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
@@ -128,18 +128,14 @@ const PnspcdPage: React.FC = () => {
           >
             <InfoCard title="Fixação e Revisão – Questões para Estudo" icon={Lightbulb}>
               <div className="not-prose">
-                {content.reviewQuestions.map((item, index) => {
-                  if ('answer' in item) {
-                    return (
-                      <OpenEndedQuestion
-                        key={index}
-                        question={item.question}
-                        answer={item.answer}
-                      />
-                    );
-                  }
-                  return null;
-                })}
+                {content.reviewQuestions.map((item, index) => (
+                  <MultipleChoiceQuestion
+                    key={index}
+                    question={item.question}
+                    options={item.options}
+                    explanation={item.explanation}
+                  />
+                ))}
               </div>
             </InfoCard>
           </motion.section>

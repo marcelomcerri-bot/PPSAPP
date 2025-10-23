@@ -12,6 +12,8 @@ import ReferenciasPage from './pages/ReferenciasPage';
 import GlossaryPage from './pages/GlossaryPage';
 import TimelinePage from './pages/TimelinePage';
 import ScrollToTop from './utils/ScrollToTop';
+import PnslgbtPage from './pages/PnslgbtPage';
+import PnspcdPage from './pages/PnspcdPage';
 
 function App() {
   return (
@@ -27,6 +29,8 @@ function App() {
           <Route path="pnstt" element={<PnsttPage />} />
           <Route path="sus" element={<SusPage />} />
           <Route path="politicas-da-pessoa-idosa" element={<PoliticasPessoaIdosaPage />} />
+          <Route path="pnspcd" element={<PnspcdPage />} />
+          <Route path="pnslgbt" element={<PnslgbtPage />} />
           <Route path="referencias" element={<ReferenciasPage />} />
           <Route path="glossario" element={<GlossaryPage />} />
           <Route path="linha-do-tempo" element={<TimelinePage />} />
